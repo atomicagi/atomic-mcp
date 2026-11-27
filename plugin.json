@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "atomic-agi",
-  "version": "1.0.0",
-  "description": "Atomic AGI is an SEO and AI search optimization platform spanning strategy, AI visibility tracking, brand reputation, content workflows, and technical audits, including Agent Experience (AX). Connect AI agents to your Atomic projects through MCP and use the included keyword research skill. Built by Omnius, a B2B SEO & AI search optimization (AEO/GEO) agency for SaaS, Fintech and AI.",
+  "version": "1.1.0",
+  "description": "Atomic AGI is an SEO and AI search optimization platform spanning strategy, AI visibility tracking, brand reputation, content workflows, and technical audits, including Agent Experience (AX). Connect AI agents to your Atomic projects through MCP and use the included skills for keyword research, AI visibility, SEO audits, content, and reporting. Built by Omnius, a B2B SEO & AI search optimization (AEO/GEO) agency for SaaS, Fintech and AI.",
   "author": {
     "name": "Atomic AGI",
     "url": "https://www.atomicagi.com"
