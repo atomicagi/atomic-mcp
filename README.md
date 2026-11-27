@@ -6,6 +6,8 @@ Built by Omnius, a B2B SEO & AI search optimization (AEO/GEO) agency for SaaS, F
 
 This public plugin connects compatible AI agents to Atomic through MCP and includes the `atomic-keyword-research` skill.
 
+The [Claude bundle](claude/README.md) adds skills for AI search analysis, technical SEO, content workflows, and reporting.
+
 ## Connect to Atomic
 
 You need an Atomic account and access to the projects you want to use. The remote MCP endpoint is:
@@ -46,3 +48,7 @@ Example: “Research keyword opportunities for my Atomic project. Check existing
 - `skills/atomic-keyword-research/SKILL.md`: reusable keyword research workflow.
 
 This repository contains the integration package, not the Atomic application or MCP server implementation. No credentials or customer data are included.
+
+## License
+
+This repository is available under the [MIT License](LICENSE).

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "atomic-agi": {
+      "type": "http",
+      "url": "https://app.atomicagi.com/api/mcp"
+    }
+  }
+}

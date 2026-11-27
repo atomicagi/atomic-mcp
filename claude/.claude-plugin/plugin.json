@@ -1,0 +1,19 @@
+{
+  "name": "atomic-agi",
+  "version": "1.0.0",
+  "description": "Research keywords and AI search visibility, prioritize SEO fixes, and work with content and reports in Atomic AGI. Built by Omnius.",
+  "author": {
+    "name": "Omnius",
+    "url": "https://www.omnius.so"
+  },
+  "homepage": "https://www.atomicagi.com",
+  "repository": "https://github.com/atomicagi/atomic-mcp",
+  "keywords": [
+    "seo",
+    "ai-search",
+    "keyword-research",
+    "content",
+    "reporting"
+  ],
+  "privacyPolicyUrl": "https://www.atomicagi.com/privacy-policy"
+}
