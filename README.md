@@ -38,6 +38,8 @@ The shared [skills directory](skills/) contains the instruction files and their 
 
 The plugin uses Atomic’s hosted MCP server. Tool requests send the project context and arguments needed for the selected action to Atomic. Creating or updating records uses the permissions of the connected account. See the [Atomic privacy policy](https://www.atomicagi.com/privacy-policy) and [contact Atomic](https://www.atomicagi.com/contact) for support.
 
+For public research, article and content skills may send search queries or public page URLs to the search or page-reading service used by the client. Atomic MCP routes web search to Exa and page reading to Browserbase through Vercel AI Gateway. When you request a change in a connected CMS such as WordPress or Webflow, Atomic sends the content and fields needed for that change to the selected service.
+
 ## License
 
 This repository is available under the [MIT License](LICENSE).
