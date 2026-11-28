@@ -8,6 +8,7 @@
     "url": "https://www.omnius.so"
   },
   "homepage": "https://www.atomicagi.com",
+  "privacyPolicyUrl": "https://www.atomicagi.com/privacy-policy",
   "termsOfServiceUrl": "https://www.atomicagi.com/terms-of-service",
   "repository": "https://github.com/atomicagi/atomic-mcp",
   "keywords": [
