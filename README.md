@@ -4,16 +4,11 @@ Atomic AGI is an SEO and AI search optimization platform. Connect your Atomic pr
 
 Built by Omnius, a B2B SEO and AI search optimization agency for SaaS, Fintech, and AI.
 
-## Connect your Atomic account
+## Account requirements
 
-You need an Atomic account with access to a project on Starter or higher. The remote MCP endpoint is `https://app.atomicagi.com/api/mcp`. Connect through your client’s OAuth flow, sign in to Atomic, and approve access. Shared projects and connected data sources follow your existing Atomic permissions.
-
-- **Claude:** use the Atomic AGI plugin or add the endpoint as a custom connector. The Claude plugin reads the skills in this repository’s `skills/` folder.
-- **Other clients:** use the same endpoint. Skill support varies by client. The portable connection definition is [mcp.json](mcp.json). See the [Atomic MCP setup guide](https://docs.atomicagi.com/settings/profile/mcp) for client-specific steps.
+Atomic AGI requires a project on Starter or higher. Claude connects to Atomic through OAuth. The permissions of the connected Atomic account determine which projects and data are available.
 
 ## Skills
-
-The shared [skills directory](skills/) contains the instruction files and their references.
 
 | Skill | Use it to |
 | --- | --- |
