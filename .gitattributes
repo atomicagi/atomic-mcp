@@ -1,0 +1,6 @@
+# GitHub source archives contain the installable plugin for MCP clients.
+# Keep branding and Registry publication records available at their raw URLs.
+/assets export-ignore
+/.claude-plugin/icon.png export-ignore
+/registry export-ignore
+/.gitattributes export-ignore
