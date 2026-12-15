@@ -1,8 +1,8 @@
 {
   "name": "atomic-agi",
   "displayName": "Atomic AGI",
-  "version": "1.0.3",
-  "description": "Research keywords and AI search visibility, prioritize SEO fixes, and work with content and reports in Atomic AGI. Built by Omnius.",
+  "version": "1.0.4",
+  "description": "Research keywords, measure AI search visibility, track brand reputation, prioritize SEO fixes, draft content and build reports in Atomic AGI. Built by Omnius.",
   "author": {
     "name": "OMNIUS DEVELOPMENT LTD",
     "url": "https://www.omnius.so"
@@ -14,8 +14,13 @@
   "keywords": [
     "seo",
     "ai-search",
+    "aeo",
+    "geo",
+    "ai-visibility",
+    "brand-reputation",
     "keyword-research",
-    "content",
+    "technical-seo",
+    "content-optimization",
     "reporting"
   ]
 }
