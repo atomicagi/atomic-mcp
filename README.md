@@ -38,3 +38,11 @@ For public research, article and content skills may send search queries or publi
 ## License
 
 This repository is available under the [MIT License](LICENSE).
+
+## MCP setup and development
+
+Connect to `https://app.atomicagi.com/api/mcp` through your client's OAuth flow. Sign in to Atomic and approve access. In Claude you can use the plugin or add the endpoint as a custom connector. Other clients can use [mcp.json](mcp.json) and install the shared [skills](skills/) using their supported installation flow. See the [Atomic MCP setup guide](https://docs.atomicagi.com/settings/profile/mcp).
+
+Make all changes on `main` through pull requests. When the Claude package changes, increase the version in `.claude-plugin/plugin.json`. GitHub Actions checks the package on pull requests and publishes it to `release/claude` after merge. Claude Directory tracks that generated branch. Never edit it directly.
+
+The package includes the Claude manifest, `.mcp.json`, Markdown skills and references, the license, and the README above this section. Other client files, registry records and artwork stay on `main`. Run `git fetch origin release/claude:refs/remotes/origin/release/claude` and `python3 .github/claude.py` to check a committed change locally.
