@@ -3,7 +3,7 @@
   "name": "com.atomicagi/mcp",
   "title": "Atomic AGI",
   "description": "Agentic AI search marketing: analytics, strategy, reputation, AX and execution. Built by Omnius.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "websiteUrl": "https://www.atomicagi.com",
   "remotes": [
     {
@@ -26,7 +26,7 @@
   },
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/atomicagi/atomic-mcp/main/assets/atomic-logo-white-background.png",
+      "src": "https://atomic-agent-files.s3.us-east-1.amazonaws.com/public/atomic-agi/branding/atomic-logo-white-background-512-v1.png",
       "mimeType": "image/png",
       "sizes": [
         "512x512"

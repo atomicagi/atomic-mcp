@@ -20,3 +20,7 @@ Published and read back com.atomicagi/mcp@1.0.1. Repository is now https://githu
 ## 1.0.2 - 2026-11-12
 
 Organization renamed to `atomicagi` (display name Atomic AGI). Repository and logo references now use https://github.com/atomicagi/atomic-mcp. Registry identity and MCP endpoint unchanged. Verified public record: https://registry.modelcontextprotocol.io/v0.1/servers/com.atomicagi%2Fmcp/versions/1.0.2
+
+## 1.0.3 - 2026-12-15
+
+Moved the Registry logo to Atomic's public S3 storage. Verified the active latest record and the original 512 × 512 PNG at its new URL. The endpoint, transport and access requirements are unchanged. Use the URL in the current server.json for new listings. Earlier logo URLs on the main branch are historical.
