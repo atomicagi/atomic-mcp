@@ -43,4 +43,4 @@ This repository is available under the [MIT License](LICENSE).
 
 Connect to `https://app.atomicagi.com/api/mcp` through your client's OAuth flow. Sign in to Atomic and approve access. In Claude you can use the plugin or add the endpoint as a custom connector. Other clients can use [mcp.json](mcp.json) and install the shared [skills](skills/) using their supported installation flow. See the [Atomic MCP setup guide](https://docs.atomicagi.com/settings/profile/mcp).
 
-Claude Directory tracks the main branch. Increase the version in the Claude manifest when releasing a plugin update. GitHub source archives include both client configurations. The repository also hosts artwork and MCP Registry records separately from the installable package.
+Claude Directory tracks the main branch. Increase the version in the Claude manifest when releasing a plugin update.
