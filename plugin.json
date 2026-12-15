@@ -4,11 +4,8 @@
   "version": "1.1.0",
   "description": "Atomic AGI is an SEO and AI search optimization platform spanning strategy, AI visibility tracking, brand reputation, content workflows, and technical audits, including Agent Experience (AX). Connect AI agents to your Atomic projects through MCP and use the included skills for keyword research, AI visibility, SEO audits, content, and reporting. Built by Omnius, a B2B SEO & AI search optimization (AEO/GEO) agency for SaaS, Fintech and AI.",
   "author": {
-    "name": "Atomic AGI",
-    "url": "https://www.atomicagi.com"
+    "name": "Atomic AGI"
   },
-  "homepage": "https://www.atomicagi.com",
-  "repository": "https://github.com/atomicagi/atomic-mcp",
   "keywords": [
     "seo",
     "ai-search",
