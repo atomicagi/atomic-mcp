@@ -10,31 +10,23 @@ You need access to an Atomic AGI project on Starter or higher. Claude connects t
 
 ## What you can ask Claude
 
-These screenshots show the project data in Atomic AGI behind each example. Replace the brand names and dates with your own.
+Choose a project and adapt the examples to your competitors and reporting period.
 
 ### Where are we least visible in AI answers?
 
 > Compare our visibility across Claude, ChatGPT, Gemini, and Perplexity over the last three months. Which engine mentions us least often? Show three tracked prompts where a competitor appears and we don’t.
 
-![Atomic AGI visibility trends by AI engine, with average position and citation share](assets/ai-visibility.png)
-
 ### Which competitors earn more citations?
 
 > Compare our brand with Semrush and Ahrefs across the same tracked prompts. Rank the three brands by visibility and then by citations. Where do the rankings differ?
-
-![Competitor comparison showing how often each brand appears and how many citations it receives](assets/competitors.png)
 
 ### What shapes our brand reputation?
 
 > Which two objections come up most often in AI answers about our brand? Quote an example of each, link the supporting sources where available, and flag claims we should verify.
 
-![Brand objections ranked by score, including pricing, setup effort, and integrations](assets/reputation.png)
-
 ### What should engineering fix first?
 
 > Review our latest completed SEO audit. Group recurring errors by root cause and give me the three highest-priority fixes. Include example URLs and a way to verify each fix.
-
-![Technical SEO audit showing site health, errors, warnings, and previous crawls](assets/seo-audit.png)
 
 ## Skills
 
