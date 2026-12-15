@@ -140,20 +140,9 @@ Default final planning columns after approval:
 5. `Category`
 6. `Hypothesis`
 
-Create `Funnel` as a `SINGLE_SELECT` column, never as `TEXT`. Use this exact config so values are constrained and rendered as selectable labels in the Grid:
+Create the `Funnel` column with `type` set to `SINGLE_SELECT`. Set the `type` inside its config to `SINGLE_SELECT` as well. In the config’s `options` array, include exactly three objects in this order. Set both `label` and `value` to `TOFU` for the first, `MOFU` for the second and `BOFU` for the third.
 
-```json
-{
-  "type": "SINGLE_SELECT",
-  "options": [
-    { "label": "TOFU", "value": "TOFU" },
-    { "label": "MOFU", "value": "MOFU" },
-    { "label": "BOFU", "value": "BOFU" }
-  ]
-}
-```
-
-Pass both `type: "SINGLE_SELECT"` and the config when creating the column. When updating an authorized monthly sheet whose `Funnel` column is still `TEXT`, change only that column to the select contract before writing funnel values. Preserve a correctly configured existing select column.
+When updating an authorized monthly sheet whose `Funnel` column is still `TEXT`, change only that column to the select contract before writing funnel values. Preserve a correctly configured existing select column.
 
 Keep `Keyword` and `Title` distinct:
 
