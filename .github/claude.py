@@ -8,7 +8,9 @@ import tempfile
 
 TAG = "refs/tags/claude-release"
 MANIFEST = ".claude-plugin/plugin.json"
-REQUIRED = {MANIFEST, ".mcp.json", "LICENSE", "README.md"}
+CLAUDE_README = ".github/claude/README.md"
+REQUIRED = {MANIFEST, ".mcp.json", "LICENSE", CLAUDE_README}
+SKILL = re.compile(r"skills/[a-z0-9-]+/(SKILL[.]md|references/[a-zA-Z0-9_.-]+[.]md)")
 
 
 def git(*args, data=None):
@@ -29,15 +31,18 @@ def version(manifest):
 def package(previous):
     entries = git("ls-tree", "-rz", "HEAD", "--", *sorted(REQUIRED), "skills")
     files = set()
+    selected = []
     for entry in entries.split(b"\0"):
         if not entry:
             continue
         meta, path = entry.decode().split("\t", 1)
-        if not meta.startswith("100644 blob ") or (path not in REQUIRED and not path.endswith(".md")):
+        if not meta.startswith("100644 blob ") or (path not in REQUIRED and not SKILL.fullmatch(path)):
             raise ValueError(f"Unexpected package file or mode: {path}")
         if "\0" in git("show", "HEAD:" + path).decode():
             raise ValueError(f"Binary file: {path}")
         files.add(path)
+        target = "README.md" if path == CLAUDE_README else path
+        selected.append(f"{meta}\t{target}\0".encode())
     if REQUIRED - files or not any(p.endswith("/SKILL.md") for p in files):
         raise ValueError("Missing required files or skills")
     config = json.loads(git("show", "HEAD:.mcp.json"))
@@ -45,7 +50,7 @@ def package(previous):
     if server["type"] != "http" or server["url"] != "https://app.atomicagi.com/api/mcp":
         raise ValueError("Check the Atomic MCP endpoint")
 
-    git("update-index", "-z", "--index-info", data=entries)
+    git("update-index", "-z", "--index-info", data=b"".join(selected))
     old = json.loads(git("show", previous + ":" + MANIFEST))
     manifest = json.loads(git("show", "HEAD:" + MANIFEST))
     if manifest["name"] != old["name"]:
@@ -61,7 +66,18 @@ def package(previous):
         data = (json.dumps(manifest, indent=2, ensure_ascii=False) + "\n").encode()
         blob = git("hash-object", "-w", "--stdin", data=data).decode().strip()
         git("update-index", "--add", "--cacheinfo", "100644", blob, MANIFEST)
-    return git("write-tree").decode().strip(), manifest["version"]
+    tree = git("write-tree").decode().strip()
+    verify_tree(tree)
+    return tree, manifest["version"]
+
+
+def verify_tree(tree):
+    paths = git("ls-tree", "-rz", "--name-only", tree).decode().split("\0")
+    for path in filter(None, paths):
+        if path not in {MANIFEST, ".mcp.json", "LICENSE", "README.md"} and not SKILL.fullmatch(path):
+            raise ValueError(f"Unexpected Claude release path: {path}")
+    if oid(tree + ":README.md") != oid("HEAD:" + CLAUDE_README):
+        raise ValueError("Claude release must use the dedicated README")
 
 
 def main():

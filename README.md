@@ -8,6 +8,16 @@ Built by Omnius, a B2B SEO and AI search optimization agency for SaaS, Fintech, 
 
 Atomic AGI requires a project on Starter or higher. Claude connects to Atomic through OAuth. The permissions of the connected Atomic account determine which projects and data are available.
 
+## MCP setup
+
+Connect to `https://app.atomicagi.com/api/mcp` using Streamable HTTP. Sign in through OAuth and approve access to Atomic AGI. In Claude, use the plugin or add the endpoint as a custom connector. For other compatible clients, use [mcp.json](mcp.json) and install the [skills](skills/) through the client’s installation flow.
+
+See the [Atomic MCP setup guide](https://docs.atomicagi.com/settings/profile/mcp) for client instructions. The [Registry manifest](registry/server.json) and [release history](registry/RELEASE.md) document the public server registration.
+
+## Development
+
+Make changes on `main`. GitHub Actions assembles the [Claude package](.github/CLAUDE-RELEASE.md) and updates the `claude-release` tag when its contents change. Edit the [Claude README](.github/claude/README.md) separately from this page.
+
 ## Skills
 
 | Skill | Use it to |
